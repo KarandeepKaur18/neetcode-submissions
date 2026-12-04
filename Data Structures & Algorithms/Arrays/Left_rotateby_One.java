@@ -12,6 +12,8 @@ class Solution {
         nums[nums.length - 1] = temp;
     }
 }
+// time :O(1)
+// Space = O(1);
 
 // --------------------------------------------------Left ROtate by K elements ------------------------
 class Solution {
@@ -37,4 +39,7 @@ class Solution {
         }
     }
 }
+
+// Time = O(n);
+// Space = O(1);
 
